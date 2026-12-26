@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aditya Tiwari, student developer</title>
+<meta name="claude:search" content="A personal portfolio website for a student developer. A hostel building at night has lit windows that open each project, followed by project details, skills and contact links. Dusk indigo with lamp yellow, coral and mint.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#1b1942;--deep:#121030;--brick:#2a2760;--chalk:#efecff;--mute:#b3aedb;--lamp:#ffc857;--coral:#ff7a93;--mint:#63e6c4}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--night);color:var(--chalk);font:400 17px/1.65 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(2rem,5vw,3.2rem);font-weight:800}a{color:inherit}
+.wrap{max-width:1080px;margin:auto;padding-inline:22px}
+:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-block:22px}
+nav b{font:800 1.15rem 'Bricolage Grotesque',sans-serif}nav div{display:flex;gap:22px}
+nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--lamp)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:end;padding-top:48px}
+h1{font-size:clamp(2.7rem,7.4vw,5.4rem);font-weight:800}
+.hero p{color:var(--mute);max-width:46ch;margin:22px 0 30px;font-size:1.12rem}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;background:var(--lamp);color:var(--deep);font-weight:600;text-decoration:none;border:2px solid var(--lamp)}
+.btn.alt{background:none;color:var(--chalk);border-color:var(--brick)}.btn.alt:hover{border-color:var(--chalk)}
+.row{display:flex;gap:12px;flex-wrap:wrap}.copy{padding-bottom:64px}
+.block{background:var(--brick);border-radius:150px 150px 0 0;padding:64px 28px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.win{aspect-ratio:3/4;border:0;border-radius:40px 40px 4px 4px;background:var(--deep);cursor:pointer;position:relative;transition:background .25s,box-shadow .25s;font:600 .82rem/1.2 Figtree,sans-serif;color:var(--deep);padding:8px 4px;display:flex;align-items:flex-end;justify-content:center}
+.win::before{content:"";position:absolute;inset:14% 49% 0;background:var(--brick);opacity:.55}
+.win span{position:relative}
+.win.on{background:var(--c,var(--lamp));box-shadow:0 0 34px -6px var(--c,var(--lamp))}
+.win.p:hover,.win.p:focus-visible{box-shadow:0 0 48px 2px var(--c)}
+.door{height:66px;margin:16px auto 0;width:27%;background:var(--deep);border-radius:40px 40px 0 0}
+.hint{text-align:center;color:var(--mute);font-size:.9rem;padding:14px 0;border-top:4px solid var(--brick)}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:0;padding-top:24px}.copy{padding-bottom:40px}.block{max-width:420px;width:100%;margin:auto}}
+</style>
+<header class="wrap">
+<nav><b>Aditya Tiwari</b><div><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+<div class="hero">
+<div class="copy">
+<h1>I build things after lights out.</h1>
+<p>I'm Aditya, a computer science student. I turn hostel-life problems into web apps, like watching a film together or settling a fight with your roommate.</p>
+<div class="row"><a class="btn" href="#work">See my work</a><a class="btn alt" href="https://github.com/adityatiw142-cloud">Visit my GitHub</a></div>
+</div>
+<div>
+<div class="block">
+<div class="grid">
+<button class="win" aria-label="Toggle light"></button>
+<button class="win p on" data-go="stream" style="--c:var(--mint)"><span>Stream.Co</span></button>
+<button class="win" aria-label="Toggle light"></button>
+<button class="win p on" data-go="room" style="--c:var(--coral)"><span>RoomCo</span></button>
+<button class="win" aria-label="Toggle light"></button>
+<button class="win p on" data-go="sentinel" style="--c:var(--lamp)"><span>Sentinel<wbr>AI</span></button>
+</div>
+<div class="door"></div>
+</div>
+</div>
+</div>
+<div class="hint">Tap a lit window to open a project.</div>
+</header>
+
+<style>
+#work{padding-top:96px}
+.project{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;padding:48px 0;border-bottom:1px solid var(--brick);transition:background .4s}
+.project h3{font-size:clamp(1.9rem,4vw,2.7rem);color:var(--c);font-weight:800}
+.status{color:var(--mute);margin-top:10px}
+.project p+p{margin-top:12px}.project .lead{font-size:1.2rem;max-width:52ch}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:22px 0}
+.tags li{border:1px solid var(--c);border-radius:6px;padding:2px 10px;font-size:.9rem}
+.project .btn{background:var(--c);border-color:var(--c)}.project .btn.alt{background:none;border-color:var(--brick);color:var(--chalk)}
+.project:target h3{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:8px}
+@media(max-width:700px){.project{grid-template-columns:1fr;gap:16px}}
+</style>
+<main>
+<section id="work" class="wrap">
+<h2>Things I've been working on</h2>
+<article class="project" id="stream" style="--c:var(--mint)">
+<div><h3>Stream.Co</h3><p class="status">Live web app</p></div>
+<div><p class="lead">A watch party in your browser. Friends see the video in sync, chat, and talk over voice or video calls.</p>
+<ul class="tags"><li>Node.js</li><li>Express</li><li>Socket.IO</li><li>WebRTC</li><li>HTML, CSS, JavaScript</li></ul>
+<div class="row"><a class="btn" href="https://friday-reel.onrender.com/">Open Stream.Co</a><a class="btn alt" href="https://github.com/adityatiw142-cloud/Friday-Reel">View the code</a></div></div>
+</article>
+<article class="project" id="room" style="--c:var(--coral)">
+<div><h3>RoomCo</h3><p class="status">Built for PromptWars Kanpur</p></div>
+<div><p class="lead">An AI judge for hostel life. Room Court settles roommate disputes and Mess Court rates your meal from a photo, with a punishment wheel and rankings.</p>
+<p>An earlier version, RoomCourt, scored 95.12 out of 100 in Hack2Skill's AI evaluation.</p>
+<ul class="tags"><li>AI</li><li>Vercel</li><li>Upstash Redis</li></ul>
+<div class="row"><a class="btn" href="https://roomcourtpromptwars-git-main-kavach16.vercel.app/">Open RoomCo</a><a class="btn alt" href="https://github.com/adityatiw142-cloud/work-ho-jaaye">View the code</a></div></div>
+</article>
+<article class="project" id="sentinel" style="--c:var(--lamp)">
+<div><h3>SentinelAI</h3><p class="status">Idea deck, UNIVION: Chronos De Novo</p></div>
+<div><p class="lead">A concept for catching bank account takeovers by connecting the dots between logins, devices and transactions.</p>
+<p>Proposed for the Cybersecurity track by team Gapco, which I lead.</p>
+<ul class="tags"><li>Cybersecurity</li><li>Event correlation</li></ul></div>
+</article>
+</section>
+
+<style>
+#about{padding-block:96px;display:grid;grid-template-columns:1fr 1fr;gap:48px}
+#about p{margin-top:18px;max-width:52ch;color:var(--mute)}
+dl div{padding:18px 0;border-top:1px solid var(--brick)}
+dt{font:800 1.2rem 'Bricolage Grotesque',sans-serif}dd{color:var(--mute)}
+@media(max-width:700px){#about{grid-template-columns:1fr}}
+</style>
+<section id="about" class="wrap">
+<div><h2>About me</h2>
+<p>I'm studying Computer Science and Engineering (CSE). I live in a hostel, which is a good place to find problems worth solving: what to watch, who cleans the room, whether the mess food was fair.</p>
+<p>Next on my wishlist is Buddy, a voice assistant that wakes when I say "hey buddy".</p></div>
+<dl>
+<div><dt>Front end</dt><dd>HTML, CSS, JavaScript, mobile-friendly layouts</dd></div>
+<div><dt>Back end and real time</dt><dd>Node.js, Express, Socket.IO, WebRTC</dd></div>
+<div><dt>Shipping</dt><dd>GitHub Codespaces, Render, Vercel</dd></div>
+</dl>
+</section>
+</main>
+
+<style>
+footer{background:var(--lamp);color:var(--deep);padding:80px 0 32px}
+footer p{max-width:48ch;margin:16px 0 28px}
+footer .btn{background:var(--deep);border-color:var(--deep);color:var(--chalk)}
+footer small{display:block;margin-top:56px}
+footer :focus-visible{outline-color:var(--deep)}
+</style>
+<footer id="contact"><div class="wrap">
+<h2>Got an idea or a team spot?</h2>
+<p>I'm up for hackathons, side projects and internships.</p>
+<div class="row" id="links"><a class="btn" href="https://github.com/adityatiw142-cloud">Find me on GitHub</a></div>
+<p style="margin:20px 0 0">Email: adityatiw164@gmail.com</p>
+<small>Designed and built for Aditya Tiwari</small>
+</div></footer>
+
+<script>
+// Add your details here. A button appears for each one you fill in.
+const contact={email:"adityatiw164@gmail.com",linkedin:"https://www.linkedin.com/in/aditya-tiwari-736263416"};
+const links=document.getElementById('links');
+const add=(text,href)=>{const a=document.createElement('a');a.className='btn';a.textContent=text;a.href=href;links.append(a)};
+if(contact.email)add('Email me','mailto:'+contact.email);
+if(contact.linkedin)add('Connect on LinkedIn',contact.linkedin);
+document.querySelectorAll('.win').forEach(w=>w.addEventListener('click',()=>{
+  if(w.dataset.go)document.getElementById(w.dataset.go).scrollIntoView();
+  else w.classList.toggle('on');
+}));
+</script>
+</body>
+</html>
